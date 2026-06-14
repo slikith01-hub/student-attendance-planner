@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance Planner",
+  "description": "A high-fidelity self-attendance log and smart bunk planner for students. Tracks 7 daily subject sessions, sets custom targets, computes bunk safety margins, and simulates attendance schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
